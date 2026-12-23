@@ -1,0 +1,25 @@
+ELECTROMIOGRAFO - Control 2 - Universidad Nacional de Piura
+Silva Reyes William Jesus / Valdiviezo Anton Jery Josue
+Captura: 20.0 s a 2000 Hz (40002 muestras)
+
+PARAMETROS FISIOLOGICOS (senal en A1, despues del acondicionamiento)
+  RMS  reposo / contraccion :    33.4 /   167.0 mV
+  MAV  reposo / contraccion :    29.7 /   118.5 mV
+  Frecuencia mediana        :    85.9 Hz
+  Frecuencia media          :   102.0 Hz
+  SNR (contraccion/reposo)  :    14.0 dB
+  Potencia en 60 Hz         : 8.15e-04 V^2/Hz
+
+COMPARACION DE FILTROS DE ENVOLVENTE        FIR media movil     IIR 1er orden
+  Orden                                          199                 1
+  Frecuencia de corte (-3 dB)                4.43 Hz           4.43 Hz
+  Atenuacion a 60 Hz                  >100 dB (cero)           22.6 dB
+  Atenuacion a 120 Hz                 >100 dB (cero)           28.6 dB
+  Retardo                                    49.8 ms           35.7 ms
+  SNR de la envolvente                       12.7 dB           11.7 dB   (sin filtro: 0.1 dB)
+  Tiempo de calculo en PC                  0.0074 us         0.0159 us  por muestra
+  Operaciones por muestra   FIR: 2 sumas/restas + 1 division por muestra (forma recursiva)
+                            IIR: 1 multiplicacion + 2 sumas/restas por muestra
+  Memoria                   FIR: 200 muestras   IIR: 1 muestra
+
+Media movil de la Nucleo (tiempo real) vs MATLAB: error RMS = 0.05 mV

@@ -1,0 +1,255 @@
+ERC report (2026-12-22T10:02:24, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
+
+***** Sheet /
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(30.48 mm, 76.20 mm): Symbol J1 [JACK4]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(30.48 mm, 208.28 mm): Symbol J2 [BAT3]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(40.64 mm, 81.28 mm): Symbol #PWR01 [GND]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(50.80 mm, 210.82 mm): Symbol C1 [C_V]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(50.80 mm, 215.90 mm): Symbol C2 [C_V]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(60.96 mm, 76.20 mm): Symbol RIN1 [R_H]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(60.96 mm, 91.44 mm): Symbol RIN2 [R_H]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(60.96 mm, 152.40 mm): Symbol R14 [R_H]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(71.12 mm, 83.82 mm): Symbol RG1 [R_V]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(71.12 mm, 210.82 mm): Symbol C5 [C_V]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(71.12 mm, 215.90 mm): Symbol C6 [C_V]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(83.82 mm, 162.56 mm): Symbol #PWR09 [GND]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(91.44 mm, 71.12 mm): Symbol #PWR03 [+9V]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(91.44 mm, 83.82 mm): Symbol U1 [AD620]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(91.44 mm, 96.52 mm): Symbol #PWR04 [-9V]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(91.44 mm, 208.28 mm): Symbol #PWR19 [+9V]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(91.44 mm, 218.44 mm): Symbol #PWR21 [-9V]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(93.98 mm, 139.70 mm): Symbol RV1 [POT]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(93.98 mm, 154.94 mm): Symbol U3 [TL072]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(96.52 mm, 213.36 mm): Symbol #PWR20 [GND]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(106.68 mm, 88.90 mm): Symbol #PWR02 [GND]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(114.30 mm, 83.82 mm): Symbol R3 [R_H]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(116.84 mm, 208.28 mm): Symbol #PWR22 [+9V]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(116.84 mm, 213.36 mm): Symbol U2 [TL074]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(116.84 mm, 218.44 mm): Symbol #PWR23 [-9V]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(121.92 mm, 154.94 mm): Symbol R15 [R_H]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(127.00 mm, 93.98 mm): Symbol #PWR05 [GND]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(137.16 mm, 71.12 mm): Symbol R4 [R_H]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(137.16 mm, 86.36 mm): Symbol U2 [TL074]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(137.16 mm, 144.78 mm): Symbol #PWR10 [+3V3]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(137.16 mm, 149.86 mm): Symbol D4 [D_V]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(137.16 mm, 208.28 mm): Symbol #PWR24 [+9V]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(137.16 mm, 213.36 mm): Symbol U3 [TL072]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(137.16 mm, 218.44 mm): Symbol #PWR25 [-9V]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(147.32 mm, 160.02 mm): Symbol D3 [D_V]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(147.32 mm, 165.10 mm): Symbol #PWR11 [GND]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(154.94 mm, 86.36 mm): Symbol C3 [C_H]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(167.64 mm, 86.36 mm): Symbol R5 [R_H]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(180.34 mm, 96.52 mm): Symbol #PWR06 [GND]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(182.88 mm, 208.28 mm): Symbol J5 [CONN2_R]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(190.50 mm, 73.66 mm): Symbol R6 [R_H]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(190.50 mm, 88.90 mm): Symbol U2 [TL074]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(203.20 mm, 154.94 mm): Symbol C8 [CP_HR]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(203.20 mm, 210.82 mm): Symbol C7 [CP_V]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(215.90 mm, 88.90 mm): Symbol R7 [R_H]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(215.90 mm, 144.78 mm): Symbol #PWR12 [+3V3]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(215.90 mm, 149.86 mm): Symbol R16 [R_V]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(215.90 mm, 160.02 mm): Symbol R17 [R_V]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(215.90 mm, 165.10 mm): Symbol #PWR13 [GND]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(223.52 mm, 213.36 mm): Symbol JP1 [PUENTE]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(231.14 mm, 154.94 mm): Symbol R18 [R_H]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(233.68 mm, 99.06 mm): Symbol #PWR07 [GND]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(233.68 mm, 213.36 mm): Symbol #PWR26 [GND]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(238.76 mm, 63.50 mm): Symbol R9 [R_H]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(238.76 mm, 76.20 mm): Symbol R8 [R_H]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(243.84 mm, 91.44 mm): Symbol U2 [TL074]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(243.84 mm, 157.48 mm): Symbol C9 [C_V]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(243.84 mm, 160.02 mm): Symbol #PWR14 [GND]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(254.00 mm, 160.02 mm): Symbol D5 [D_V]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(254.00 mm, 165.10 mm): Symbol #PWR15 [GND]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(259.08 mm, 63.50 mm): Symbol D2 [D_KA]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(259.08 mm, 76.20 mm): Symbol D1 [D_AK]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(264.16 mm, 144.78 mm): Symbol #PWR16 [+3V3]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(264.16 mm, 149.86 mm): Symbol D6 [D_V]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(264.16 mm, 208.28 mm): Symbol SV1 [SERVO3]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(264.16 mm, 238.76 mm): Symbol J6 [CONN2_L]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(284.48 mm, 83.82 mm): Symbol R10 [R_H]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(289.56 mm, 208.28 mm): Symbol SV2 [SERVO3]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(309.88 mm, 71.12 mm): Symbol U2 [TL074]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(309.88 mm, 83.82 mm): Symbol R11 [R_H]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(314.96 mm, 208.28 mm): Symbol SV3 [SERVO3]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(320.04 mm, 152.40 mm): Symbol #PWR17 [GND]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(327.66 mm, 157.48 mm): Symbol #PWR18 [+3V3]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(335.28 mm, 71.12 mm): Symbol R12 [R_H]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(340.36 mm, 142.24 mm): Symbol J3 [NUCLEO4]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(340.36 mm, 208.28 mm): Symbol SV4 [SERVO3]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(353.06 mm, 81.28 mm): Symbol #PWR08 [GND]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(363.22 mm, 48.26 mm): Symbol C4 [CP_H]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(363.22 mm, 58.42 mm): Symbol R13 [R_H]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(363.22 mm, 73.66 mm): Symbol U3 [TL072]
+[lib_symbol_issues]: La configuración actual no incluye la biblioteca de símbolos 'EMG'
+    ; warning
+    @(365.76 mm, 208.28 mm): Symbol SV5 [SERVO3]
+
+ ** ERC messages: 81  Errors 0  Warnings 81
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

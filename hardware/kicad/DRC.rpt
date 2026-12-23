@@ -1,0 +1,576 @@
+** Drc report for EMG_mano_5servos.kicad_pcb **
+** Created on 2026-12-22T09:34:27 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 155 DRC violations **
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: restricciones de configuración de placa para serigrafía; warning
+    @(100.0000 mm, 100.0000 mm): Rectangle on Edge.Cuts
+    @(100.0000 mm, 139.4000 mm): Reference field of J1
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: restricciones de configuración de placa para serigrafía; warning
+    @(100.0000 mm, 100.0000 mm): Rectangle on Edge.Cuts
+    @(100.0000 mm, 136.0000 mm): Segment of J1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: restricciones de configuración de placa para serigrafía; warning
+    @(100.0000 mm, 100.0000 mm): Rectangle on Edge.Cuts
+    @(114.0000 mm, 143.4000 mm): Segment of J1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: restricciones de configuración de placa para serigrafía; warning
+    @(100.0000 mm, 100.0000 mm): Rectangle on Edge.Cuts
+    @(100.0000 mm, 143.4000 mm): Segment of J1 on F.Silkscreen
+[lib_footprint_issues]: La configuración actual no incluye la biblioteca de huellas 'EMG'
+    Local override; warning
+    @(100.0000 mm, 142.0000 mm): Footprint J1
+[lib_footprint_issues]: La huella 'TerminalBlock_1x03_P5.08mm' no se encontró en la biblioteca 'TerminalBlock'
+    Local override; warning
+    @(112.0000 mm, 108.0000 mm): Footprint J2
+[lib_footprint_issues]: La huella 'PinHeader_1x04_P2.54mm' no se encontró en la biblioteca 'Connector_PinHeader_2.54mm'
+    Local override; warning
+    @(192.0000 mm, 158.0000 mm): Footprint J3
+[lib_footprint_mismatch]: La huella 'CP_Radial_D5.0mm_P2.50mm' no coincide con la copia en la biblioteca 'Capacitor_THT'
+    Local override; warning
+    @(134.0000 mm, 164.0000 mm): Footprint C8
+[lib_footprint_mismatch]: La huella 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' no coincide con la copia en la biblioteca 'Resistor_THT'
+    Local override; warning
+    @(142.0000 mm, 166.0000 mm): Footprint R16
+[lib_footprint_mismatch]: La huella 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' no coincide con la copia en la biblioteca 'Resistor_THT'
+    Local override; warning
+    @(152.1600 mm, 162.0000 mm): Footprint R17
+[lib_footprint_mismatch]: La huella 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' no coincide con la copia en la biblioteca 'Resistor_THT'
+    Local override; warning
+    @(154.5000 mm, 164.5000 mm): Footprint R18
+[lib_footprint_mismatch]: La huella 'C_Disc_D5.0mm_W2.5mm_P5.00mm' no coincide con la copia en la biblioteca 'Capacitor_THT'
+    Local override; warning
+    @(160.0000 mm, 169.0000 mm): Footprint C9
+[lib_footprint_mismatch]: La huella 'D_DO-35_SOD27_P7.62mm_Horizontal' no coincide con la copia en la biblioteca 'Diode_THT'
+    Local override; warning
+    @(168.0000 mm, 166.0000 mm): Footprint D6
+[lib_footprint_mismatch]: La huella 'D_DO-35_SOD27_P7.62mm_Horizontal' no coincide con la copia en la biblioteca 'Diode_THT'
+    Local override; warning
+    @(168.0000 mm, 171.0000 mm): Footprint D5
+[lib_footprint_mismatch]: La huella 'DIP-8_W7.62mm_Socket' no coincide con la copia en la biblioteca 'Package_DIP'
+    Local override; warning
+    @(126.0000 mm, 130.0000 mm): Footprint U1
+[lib_footprint_mismatch]: La huella 'DIP-14_W7.62mm_Socket' no coincide con la copia en la biblioteca 'Package_DIP'
+    Local override; warning
+    @(148.0000 mm, 126.0000 mm): Footprint U2
+[lib_footprint_mismatch]: La huella 'DIP-8_W7.62mm_Socket' no coincide con la copia en la biblioteca 'Package_DIP'
+    Local override; warning
+    @(180.0000 mm, 128.0000 mm): Footprint U3
+[lib_footprint_mismatch]: La huella 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' no coincide con la copia en la biblioteca 'Resistor_THT'
+    Local override; warning
+    @(112.0000 mm, 135.5000 mm): Footprint RIN1
+[lib_footprint_mismatch]: La huella 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' no coincide con la copia en la biblioteca 'Resistor_THT'
+    Local override; warning
+    @(112.0000 mm, 131.0000 mm): Footprint RIN2
+[lib_footprint_mismatch]: La huella 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' no coincide con la copia en la biblioteca 'Resistor_THT'
+    Local override; warning
+    @(124.7000 mm, 124.0000 mm): Footprint RG
+[lib_footprint_mismatch]: La huella 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' no coincide con la copia en la biblioteca 'Resistor_THT'
+    Local override; warning
+    @(140.5000 mm, 125.0000 mm): Footprint R3
+[lib_footprint_mismatch]: La huella 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' no coincide con la copia en la biblioteca 'Resistor_THT'
+    Local override; warning
+    @(150.0000 mm, 120.0000 mm): Footprint R4
+[lib_footprint_mismatch]: La huella 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' no coincide con la copia en la biblioteca 'Resistor_THT'
+    Local override; warning
+    @(144.0000 mm, 144.0000 mm): Footprint R5
+[lib_footprint_mismatch]: La huella 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' no coincide con la copia en la biblioteca 'Resistor_THT'
+    Local override; warning
+    @(150.0000 mm, 147.0000 mm): Footprint R6
+[lib_footprint_mismatch]: La huella 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' no coincide con la copia en la biblioteca 'Resistor_THT'
+    Local override; warning
+    @(160.0000 mm, 150.0000 mm): Footprint R7
+[lib_footprint_mismatch]: La huella 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' no coincide con la copia en la biblioteca 'Resistor_THT'
+    Local override; warning
+    @(172.0000 mm, 145.0000 mm): Footprint R8
+[lib_footprint_mismatch]: La huella 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' no coincide con la copia en la biblioteca 'Resistor_THT'
+    Local override; warning
+    @(163.0000 mm, 127.0000 mm): Footprint R9
+[lib_footprint_mismatch]: La huella 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' no coincide con la copia en la biblioteca 'Resistor_THT'
+    Local override; warning
+    @(168.0000 mm, 124.0000 mm): Footprint R10
+[lib_footprint_mismatch]: La huella 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' no coincide con la copia en la biblioteca 'Resistor_THT'
+    Local override; warning
+    @(157.0000 mm, 119.0000 mm): Footprint R11
+[lib_footprint_mismatch]: La huella 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' no coincide con la copia en la biblioteca 'Resistor_THT'
+    Local override; warning
+    @(180.0000 mm, 115.0000 mm): Footprint R12
+[lib_footprint_mismatch]: La huella 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' no coincide con la copia en la biblioteca 'Resistor_THT'
+    Local override; warning
+    @(175.0000 mm, 124.0000 mm): Footprint R13
+[lib_footprint_mismatch]: La huella 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' no coincide con la copia en la biblioteca 'Resistor_THT'
+    Local override; warning
+    @(180.0000 mm, 144.0000 mm): Footprint R14
+[lib_footprint_mismatch]: La huella 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' no coincide con la copia en la biblioteca 'Resistor_THT'
+    Local override; warning
+    @(196.0000 mm, 152.0000 mm): Footprint R15
+[lib_footprint_mismatch]: La huella 'C_Disc_D5.0mm_W2.5mm_P5.00mm' no coincide con la copia en la biblioteca 'Capacitor_THT'
+    Local override; warning
+    @(144.0000 mm, 126.0000 mm): Footprint C3
+[lib_footprint_mismatch]: La huella 'C_Disc_D5.0mm_W2.5mm_P5.00mm' no coincide con la copia en la biblioteca 'Capacitor_THT'
+    Local override; warning
+    @(112.0000 mm, 114.0000 mm): Footprint C1
+[lib_footprint_mismatch]: La huella 'C_Disc_D5.0mm_W2.5mm_P5.00mm' no coincide con la copia en la biblioteca 'Capacitor_THT'
+    Local override; warning
+    @(120.0000 mm, 118.0000 mm): Footprint C2
+[lib_footprint_mismatch]: La huella 'C_Disc_D5.0mm_W2.5mm_P5.00mm' no coincide con la copia en la biblioteca 'Capacitor_THT'
+    Local override; warning
+    @(140.0000 mm, 114.0000 mm): Footprint C5
+[lib_footprint_mismatch]: La huella 'C_Disc_D5.0mm_W2.5mm_P5.00mm' no coincide con la copia en la biblioteca 'Capacitor_THT'
+    Local override; warning
+    @(148.0000 mm, 156.0000 mm): Footprint C6
+[lib_footprint_mismatch]: La huella 'CP_Radial_D5.0mm_P2.50mm' no coincide con la copia en la biblioteca 'Capacitor_THT'
+    Local override; warning
+    @(176.0000 mm, 138.0000 mm): Footprint C4
+[lib_footprint_mismatch]: La huella 'D_DO-35_SOD27_P7.62mm_Horizontal' no coincide con la copia en la biblioteca 'Diode_THT'
+    Local override; warning
+    @(159.0000 mm, 141.2400 mm): Footprint D1
+[lib_footprint_mismatch]: La huella 'D_DO-35_SOD27_P7.62mm_Horizontal' no coincide con la copia en la biblioteca 'Diode_THT'
+    Local override; warning
+    @(160.0000 mm, 131.0800 mm): Footprint D2
+[lib_footprint_mismatch]: La huella 'D_DO-35_SOD27_P7.62mm_Horizontal' no coincide con la copia en la biblioteca 'Diode_THT'
+    Local override; warning
+    @(176.0000 mm, 156.0000 mm): Footprint D3
+[lib_footprint_mismatch]: La huella 'D_DO-35_SOD27_P7.62mm_Horizontal' no coincide con la copia en la biblioteca 'Diode_THT'
+    Local override; warning
+    @(176.0000 mm, 162.0000 mm): Footprint D4
+[lib_footprint_issues]: La huella 'Potentiometer_3pin_P5.08mm' no se encontró en la biblioteca 'Potentiometer_THT'
+    Local override; warning
+    @(194.0000 mm, 136.0000 mm): Footprint POT
+[lib_footprint_issues]: La huella 'TerminalBlock_1x02_P5.08mm' no se encontró en la biblioteca 'TerminalBlock'
+    Local override; warning
+    @(108.0000 mm, 178.0000 mm): Footprint J5
+[lib_footprint_mismatch]: La huella 'CP_Radial_D10.0mm_P5.00mm' no coincide con la copia en la biblioteca 'Capacitor_THT'
+    Local override; warning
+    @(112.0000 mm, 191.0000 mm): Footprint C7
+[lib_footprint_issues]: La huella 'PinHeader_1x02_P2.54mm' no se encontró en la biblioteca 'Connector_PinHeader_2.54mm'
+    Local override; warning
+    @(192.0000 mm, 176.0000 mm): Footprint J6
+[lib_footprint_issues]: La configuración actual no incluye la biblioteca de huellas 'EMG'
+    Local override; warning
+    @(130.0000 mm, 172.0000 mm): Footprint JPG
+[lib_footprint_issues]: La huella 'PinHeader_1x03_P2.54mm' no se encontró en la biblioteca 'Connector_PinHeader_2.54mm'
+    Local override; warning
+    @(127.0000 mm, 184.0000 mm): Footprint SV1
+[lib_footprint_issues]: La huella 'PinHeader_1x03_P2.54mm' no se encontró en la biblioteca 'Connector_PinHeader_2.54mm'
+    Local override; warning
+    @(141.0000 mm, 184.0000 mm): Footprint SV2
+[lib_footprint_issues]: La huella 'PinHeader_1x03_P2.54mm' no se encontró en la biblioteca 'Connector_PinHeader_2.54mm'
+    Local override; warning
+    @(155.0000 mm, 184.0000 mm): Footprint SV3
+[lib_footprint_issues]: La huella 'PinHeader_1x03_P2.54mm' no se encontró en la biblioteca 'Connector_PinHeader_2.54mm'
+    Local override; warning
+    @(169.0000 mm, 184.0000 mm): Footprint SV4
+[lib_footprint_issues]: La huella 'PinHeader_1x03_P2.54mm' no se encontró en la biblioteca 'Connector_PinHeader_2.54mm'
+    Local override; warning
+    @(183.0000 mm, 184.0000 mm): Footprint SV5
+[lib_footprint_mismatch]: La huella 'MountingHole_3.2mm_M3' no coincide con la copia en la biblioteca 'MountingHole'
+    Local override; warning
+    @(104.0000 mm, 104.0000 mm): Footprint H1
+[lib_footprint_mismatch]: La huella 'MountingHole_3.2mm_M3' no coincide con la copia en la biblioteca 'MountingHole'
+    Local override; warning
+    @(196.0000 mm, 104.0000 mm): Footprint H2
+[lib_footprint_mismatch]: La huella 'MountingHole_3.2mm_M3' no coincide con la copia en la biblioteca 'MountingHole'
+    Local override; warning
+    @(104.0000 mm, 194.0000 mm): Footprint H3
+[lib_footprint_mismatch]: La huella 'MountingHole_3.2mm_M3' no coincide con la copia en la biblioteca 'MountingHole'
+    Local override; warning
+    @(196.0000 mm, 194.0000 mm): Footprint H4
+[lib_footprint_issues]: La configuración actual no incluye la biblioteca de huellas 'EMG'
+    Local override; warning
+    @(129.8450 mm, 183.8200 mm): Footprint W1
+[lib_footprint_issues]: La configuración actual no incluye la biblioteca de huellas 'EMG'
+    Local override; warning
+    @(130.1625 mm, 127.6225 mm): Footprint W2
+[lib_footprint_issues]: La configuración actual no incluye la biblioteca de huellas 'EMG'
+    Local override; warning
+    @(153.0225 mm, 133.9725 mm): Footprint W3
+[lib_footprint_issues]: La configuración actual no incluye la biblioteca de huellas 'EMG'
+    Local override; warning
+    @(173.9775 mm, 141.9100 mm): Footprint W4
+[lib_footprint_issues]: La configuración actual no incluye la biblioteca de huellas 'EMG'
+    Local override; warning
+    @(136.1950 mm, 142.5450 mm): Footprint W5
+[lib_footprint_issues]: La configuración actual no incluye la biblioteca de huellas 'EMG'
+    Local override; warning
+    @(141.5925 mm, 154.2925 mm): Footprint W6
+[lib_footprint_issues]: La configuración actual no incluye la biblioteca de huellas 'EMG'
+    Local override; warning
+    @(134.9250 mm, 116.5100 mm): Footprint W7
+[lib_footprint_issues]: La configuración actual no incluye la biblioteca de huellas 'EMG'
+    Local override; warning
+    @(171.7550 mm, 122.8600 mm): Footprint W8
+[lib_footprint_issues]: La configuración actual no incluye la biblioteca de huellas 'EMG'
+    Local override; warning
+    @(185.0900 mm, 137.4650 mm): Footprint W9
+[silk_overlap]: Silkscreen clearance
+    Rule: restricciones de configuración de placa para serigrafía; warning
+    @(196.0000 mm, 194.0000 mm): Circle of H4 on F.Silkscreen
+    @(196.0000 mm, 191.4000 mm): Reference field of H4
+[silk_overlap]: Silkscreen clearance
+    Rule: restricciones de configuración de placa para serigrafía; warning
+    @(151.4400 mm, 148.7500 mm): Segment of R7 on F.Silkscreen
+    @(153.0225 mm, 133.9725 mm): Segment of W3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: restricciones de configuración de placa para serigrafía; warning
+    @(163.0600 mm, 165.7500 mm): Segment of R18 on F.Silkscreen
+    @(160.0000 mm, 166.4000 mm): Reference field of C9
+[silk_overlap]: Silkscreen clearance
+    Rule: restricciones de configuración de placa para serigrafía; warning
+    @(177.2700 mm, 138.0000 mm): Circle of C4 on F.Silkscreen
+    @(176.0000 mm, 135.4000 mm): Reference field of C4
+[silk_overlap]: Silkscreen clearance
+    Rule: restricciones de configuración de placa para serigrafía; warning
+    @(173.9775 mm, 141.9100 mm): Segment of W4 on F.Silkscreen
+    @(180.0000 mm, 141.4000 mm): Reference field of R14
+[silk_overlap]: Silkscreen clearance
+    Rule: restricciones de configuración de placa para serigrafía; warning
+    @(177.7875 mm, 140.3100 mm): Reference field of W4
+    @(177.2700 mm, 138.0000 mm): Circle of C4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: restricciones de configuración de placa para serigrafía; warning
+    @(185.0900 mm, 137.4650 mm): Segment of W9 on F.Silkscreen
+    @(181.6000 mm, 142.7500 mm): Segment of R14 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: restricciones de configuración de placa para serigrafía; warning
+    @(185.0900 mm, 137.4650 mm): Segment of W9 on F.Silkscreen
+    @(188.5600 mm, 145.2500 mm): Segment of R14 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: restricciones de configuración de placa para serigrafía; warning
+    @(186.6900 mm, 145.0850 mm): Reference field of W9
+    @(188.5600 mm, 145.2500 mm): Segment of R14 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: restricciones de configuración de placa para serigrafía; warning
+    @(191.4000 mm, 136.0000 mm): Reference field of POT
+    @(191.8000 mm, 138.0000 mm): Segment of POT on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: restricciones de configuración de placa para serigrafía; warning
+    @(169.2500 mm, 125.6000 mm): Segment of R10 on F.Silkscreen
+    @(164.6000 mm, 125.7500 mm): Segment of R9 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: restricciones de configuración de placa para serigrafía; warning
+    @(166.7500 mm, 132.5600 mm): Segment of R10 on F.Silkscreen
+    @(164.6000 mm, 125.7500 mm): Segment of R9 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: restricciones de configuración de placa para serigrafía; warning
+    @(169.2500 mm, 125.6000 mm): Segment of R10 on F.Silkscreen
+    @(171.5600 mm, 128.2500 mm): Segment of R9 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: restricciones de configuración de placa para serigrafía; warning
+    @(166.7500 mm, 132.5600 mm): Segment of R10 on F.Silkscreen
+    @(171.5600 mm, 128.2500 mm): Segment of R9 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: restricciones de configuración de placa para serigrafía; warning
+    @(171.7550 mm, 122.8600 mm): Segment of W8 on F.Silkscreen
+    @(177.6000 mm, 124.0000 mm): Reference field of R13
+[silk_overlap]: Silkscreen clearance
+    Rule: restricciones de configuración de placa para serigrafía; warning
+    @(196.0000 mm, 101.4000 mm): Reference field of H2
+    @(196.0000 mm, 104.0000 mm): Circle of H2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: restricciones de configuración de placa para serigrafía; warning
+    @(154.4000 mm, 124.7000 mm): Segment of U2 on F.Silkscreen
+    @(154.6225 mm, 141.5925 mm): Reference field of W3
+[silk_overlap]: Silkscreen clearance
+    Rule: restricciones de configuración de placa para serigrafía; warning
+    @(154.6225 mm, 141.5925 mm): Reference field of W3
+    @(154.4000 mm, 142.5400 mm): Segment of U2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: restricciones de configuración de placa para serigrafía; warning
+    @(153.0225 mm, 133.9725 mm): Segment of W3 on F.Silkscreen
+    @(154.4000 mm, 142.5400 mm): Segment of U2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: restricciones de configuración de placa para serigrafía; warning
+    @(100.0000 mm, 143.4000 mm): Segment of J1 on F.Silkscreen
+    @(100.0000 mm, 139.4000 mm): Reference field of J1
+[silk_overlap]: Silkscreen clearance
+    Rule: restricciones de configuración de placa para serigrafía; warning
+    @(100.0000 mm, 136.0000 mm): Segment of J1 on F.Silkscreen
+    @(113.6000 mm, 136.7500 mm): Segment of RIN1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: restricciones de configuración de placa para serigrafía; warning
+    @(114.0000 mm, 136.0000 mm): Segment of J1 on F.Silkscreen
+    @(120.5600 mm, 136.7500 mm): Segment of RIN1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: restricciones de configuración de placa para serigrafía; warning
+    @(134.0000 mm, 161.4000 mm): Reference field of C8
+    @(135.2700 mm, 164.0000 mm): Circle of C8 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: restricciones de configuración de placa para serigrafía; warning
+    @(109.4000 mm, 108.0000 mm): Reference field of J2
+    @(109.4000 mm, 111.5000 mm): Segment of J2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: restricciones de configuración de placa para serigrafía; warning
+    @(104.0000 mm, 104.0000 mm): Circle of H1 on F.Silkscreen
+    @(104.0000 mm, 101.4000 mm): Reference field of H1
+[silk_overlap]: Silkscreen clearance
+    Rule: restricciones de configuración de placa para serigrafía; warning
+    @(141.7500 mm, 126.6000 mm): Segment of R3 on F.Silkscreen
+    @(130.1625 mm, 127.6225 mm): Segment of W2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: restricciones de configuración de placa para serigrafía; warning
+    @(130.1625 mm, 127.6225 mm): Segment of W2 on F.Silkscreen
+    @(139.2500 mm, 133.5600 mm): Segment of R3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: restricciones de configuración de placa para serigrafía; warning
+    @(140.3225 mm, 126.0225 mm): Reference field of W2
+    @(139.2500 mm, 126.6000 mm): Segment of R3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: restricciones de configuración de placa para serigrafía; warning
+    @(112.0000 mm, 111.4000 mm): Reference field of C1
+    @(124.7600 mm, 111.5000 mm): Segment of J2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: restricciones de configuración de placa para serigrafía; warning
+    @(142.6000 mm, 125.4000 mm): Segment of C3 on F.Silkscreen
+    @(143.1000 mm, 125.0000 mm): Reference field of R3
+[silk_overlap]: Silkscreen clearance
+    Rule: restricciones de configuración de placa para serigrafía; warning
+    @(130.1625 mm, 127.6225 mm): Segment of W2 on F.Silkscreen
+    @(149.2000 mm, 142.5400 mm): Segment of U2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: restricciones de configuración de placa para serigrafía; warning
+    @(130.1625 mm, 127.6225 mm): Segment of W2 on F.Silkscreen
+    @(145.4000 mm, 125.4000 mm): Segment of C3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: restricciones de configuración de placa para serigrafía; warning
+    @(130.1625 mm, 127.6225 mm): Segment of W2 on F.Silkscreen
+    @(142.6000 mm, 131.6800 mm): Segment of C3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: restricciones de configuración de placa para serigrafía; warning
+    @(138.7350 mm, 114.9100 mm): Reference field of W7
+    @(139.4000 mm, 115.4000 mm): Segment of C5 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: restricciones de configuración de placa para serigrafía; warning
+    @(142.6000 mm, 131.6800 mm): Segment of C3 on F.Silkscreen
+    @(143.1000 mm, 125.0000 mm): Reference field of R3
+[silk_overlap]: Silkscreen clearance
+    Rule: restricciones de configuración de placa para serigrafía; warning
+    @(108.0000 mm, 175.4000 mm): Reference field of J5
+    @(104.5000 mm, 175.4000 mm): Segment of J5 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: restricciones de configuración de placa para serigrafía; warning
+    @(104.0000 mm, 191.4000 mm): Reference field of H3
+    @(104.0000 mm, 194.0000 mm): Circle of H3 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(142.0000 mm, 163.4000 mm): Reference field of R16
+    @(142.0000 mm, 162.0000 mm): PTH pad 2 [GND] of R17
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(152.1600 mm, 164.6000 mm): Reference field of R17
+    @(152.1600 mm, 166.0000 mm): PTH pad 2 [V3V3] of R16
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(153.6800 mm, 154.6000 mm): Segment of C6 on F.Silkscreen
+    @(153.0800 mm, 156.0000 mm): PTH pad 2 [VN] of C6
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(151.4400 mm, 148.7500 mm): Segment of R7 on F.Silkscreen
+    @(153.0225 mm, 149.2125 mm): PTH pad 2 [VN] of W3
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(165.6800 mm, 167.6000 mm): Segment of C9 on F.Silkscreen
+    @(165.0800 mm, 169.0000 mm): PTH pad 2 [GND] of C9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(159.4000 mm, 170.4000 mm): Segment of C9 on F.Silkscreen
+    @(160.0000 mm, 169.0000 mm): PTH pad 1 [A1] of C9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(141.5925 mm, 154.2925 mm): Segment of W6 on F.Silkscreen
+    @(141.5925 mm, 154.2925 mm): PTH pad 1 [GND] of W6
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(141.5925 mm, 154.2925 mm): Segment of W6 on F.Silkscreen
+    @(149.2125 mm, 154.2925 mm): PTH pad 2 [GND] of W6
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(173.7500 mm, 132.5600 mm): Segment of R13 on F.Silkscreen
+    @(173.1600 mm, 127.0000 mm): PTH pad 2 [N11] of R9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(176.0000 mm, 135.4000 mm): Reference field of C4
+    @(175.0000 mm, 134.1600 mm): PTH pad 2 [N31] of R13
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(186.4000 mm, 136.9200 mm): Segment of U3 on F.Silkscreen
+    @(185.0900 mm, 137.4650 mm): PTH pad 1 [GND] of W9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(173.9775 mm, 141.9100 mm): Segment of W4 on F.Silkscreen
+    @(173.9775 mm, 141.9100 mm): PTH pad 1 [VN] of W4
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(173.9775 mm, 141.9100 mm): Segment of W4 on F.Silkscreen
+    @(181.5975 mm, 141.9100 mm): PTH pad 2 [VN] of W4
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(159.0000 mm, 138.6400 mm): Reference field of D1
+    @(160.0000 mm, 138.7000 mm): PTH pad 2 [N12] of D2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(180.0000 mm, 141.4000 mm): Reference field of R14
+    @(181.5975 mm, 141.9100 mm): PTH pad 2 [VN] of W4
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(181.6000 mm, 145.2500 mm): Segment of R14 on F.Silkscreen
+    @(181.5975 mm, 141.9100 mm): PTH pad 2 [VN] of W4
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(181.6000 mm, 142.7500 mm): Segment of R14 on F.Silkscreen
+    @(181.5975 mm, 141.9100 mm): PTH pad 2 [VN] of W4
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(185.0900 mm, 137.4650 mm): Segment of W9 on F.Silkscreen
+    @(185.0900 mm, 137.4650 mm): PTH pad 1 [GND] of W9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(185.0900 mm, 137.4650 mm): Segment of W9 on F.Silkscreen
+    @(185.0900 mm, 152.7050 mm): PTH pad 2 [GND] of W9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(170.6000 mm, 124.0000 mm): Reference field of R10
+    @(171.7550 mm, 122.8600 mm): PTH pad 1 [GND] of W8
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(171.7550 mm, 122.8600 mm): Segment of W8 on F.Silkscreen
+    @(175.0000 mm, 124.0000 mm): PTH pad 1 [N32] of R13
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(171.7550 mm, 122.8600 mm): Segment of W8 on F.Silkscreen
+    @(171.7550 mm, 122.8600 mm): PTH pad 1 [GND] of W8
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(171.7550 mm, 122.8600 mm): Segment of W8 on F.Silkscreen
+    @(184.4550 mm, 122.8600 mm): PTH pad 2 [GND] of W8
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.0000 mm, 149.6000 mm): Reference field of R6
+    @(149.8400 mm, 150.0000 mm): PTH pad 2 [OP2] of R7
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(148.0000 mm, 153.4000 mm): Reference field of C6
+    @(149.2125 mm, 154.2925 mm): PTH pad 2 [GND] of W6
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(147.4000 mm, 154.6000 mm): Segment of C6 on F.Silkscreen
+    @(149.2125 mm, 154.2925 mm): PTH pad 2 [GND] of W6
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(147.4000 mm, 157.4000 mm): Segment of C6 on F.Silkscreen
+    @(148.0000 mm, 156.0000 mm): PTH pad 1 [GND] of C6
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(140.3225 mm, 126.0225 mm): Reference field of W2
+    @(140.5000 mm, 125.0000 mm): PTH pad 1 [N1] of R3
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(153.0225 mm, 133.9725 mm): Segment of W3 on F.Silkscreen
+    @(153.0225 mm, 149.2125 mm): PTH pad 2 [VN] of W3
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(153.0225 mm, 133.9725 mm): Segment of W3 on F.Silkscreen
+    @(153.0225 mm, 133.9725 mm): PTH pad 1 [VN] of W3
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(154.6225 mm, 141.5925 mm): Reference field of W3
+    @(155.6200 mm, 141.2400 mm): PTH pad 8 [N12] of U2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(100.0000 mm, 136.0000 mm): Segment of J1 on F.Silkscreen
+    @(112.0000 mm, 135.5000 mm): PTH pad 1 [E_RING] of RIN1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.1950 mm, 142.5450 mm): Segment of W5 on F.Silkscreen
+    @(136.1950 mm, 137.4650 mm): PTH pad 2 [GND] of W5
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.1950 mm, 142.5450 mm): Segment of W5 on F.Silkscreen
+    @(136.1950 mm, 142.5450 mm): PTH pad 1 [GND] of W5
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(117.6800 mm, 112.6000 mm): Segment of C1 on F.Silkscreen
+    @(117.0800 mm, 114.0000 mm): PTH pad 2 [GND] of C1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(111.4000 mm, 115.4000 mm): Segment of C1 on F.Silkscreen
+    @(112.0000 mm, 114.0000 mm): PTH pad 1 [VP] of C1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(125.6800 mm, 116.6000 mm): Segment of C2 on F.Silkscreen
+    @(125.0800 mm, 118.0000 mm): PTH pad 2 [VN] of C2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(119.4000 mm, 119.4000 mm): Segment of C2 on F.Silkscreen
+    @(120.0000 mm, 118.0000 mm): PTH pad 1 [GND] of C2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(142.6000 mm, 125.4000 mm): Segment of C3 on F.Silkscreen
+    @(144.0000 mm, 126.0000 mm): PTH pad 1 [N2] of C3
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(130.1625 mm, 127.6225 mm): Segment of W2 on F.Silkscreen
+    @(130.1625 mm, 127.6225 mm): PTH pad 1 [VN] of W2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(130.1625 mm, 127.6225 mm): Segment of W2 on F.Silkscreen
+    @(148.0000 mm, 128.5400 mm): PTH pad 2 [N1] of U2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(130.1625 mm, 127.6225 mm): Segment of W2 on F.Silkscreen
+    @(150.4825 mm, 127.6225 mm): PTH pad 2 [VN] of W2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(146.6000 mm, 126.0000 mm): Reference field of C3
+    @(148.0000 mm, 126.0000 mm): PTH pad 1 [N2] of U2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(145.6800 mm, 112.6000 mm): Segment of C5 on F.Silkscreen
+    @(145.0800 mm, 114.0000 mm): PTH pad 2 [GND] of C5
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(139.4000 mm, 115.4000 mm): Segment of C5 on F.Silkscreen
+    @(140.0000 mm, 114.0000 mm): PTH pad 1 [VP] of C5
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(138.7350 mm, 114.9100 mm): Reference field of W7
+    @(140.0000 mm, 114.0000 mm): PTH pad 1 [VP] of C5
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(134.9250 mm, 116.5100 mm): Segment of W7 on F.Silkscreen
+    @(134.9250 mm, 116.5100 mm): PTH pad 1 [GND] of W7
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(134.9250 mm, 116.5100 mm): Segment of W7 on F.Silkscreen
+    @(142.5450 mm, 116.5100 mm): PTH pad 2 [GND] of W7
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(143.1000 mm, 125.0000 mm): Reference field of R3
+    @(144.0000 mm, 126.0000 mm): PTH pad 1 [N2] of C3
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(145.4000 mm, 131.6800 mm): Segment of C3 on F.Silkscreen
+    @(144.0000 mm, 131.0800 mm): PTH pad 2 [N28] of C3
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(129.8450 mm, 183.8200 mm): Segment of W1 on F.Silkscreen
+    @(129.8450 mm, 183.8200 mm): PTH pad 1 [GND_S] of W1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(129.8450 mm, 183.8200 mm): Segment of W1 on F.Silkscreen
+    @(137.4650 mm, 183.8200 mm): PTH pad 2 [GND_S] of W1
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
