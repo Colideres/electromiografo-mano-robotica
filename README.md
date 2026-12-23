@@ -160,7 +160,7 @@ En `matlab/resultados/` está una captura real (`captura.mat`), las tres figuras
 
 1. Armar el circuito según `hardware/kicad/EMG_esquematico.kicad_sch` (o fabricar la placa).
 2. Conectar A0, A1, GND y 3V3 del circuito a la Nucleo, y las señales de los servos a D5 y D4.
-3. Abrir `firmware/EMG_Servo` en STM32CubeIDE (File > Open Projects from File System), compilar y cargar.
+3. En STM32CubeIDE, crear el proyecto a partir del archivo `firmware/EMG_Servo/EMG_Servo.ioc` (File > New > STM32 Project from an Existing STM32CubeMX Configuration File). Copiar encima la carpeta `Core` del repositorio, compilar y cargar.
 4. Colocar los electrodos: dos sobre el músculo flexor del antebrazo y el de referencia cerca del codo o la muñeca.
 5. Encender. Durante la calibración, mantener el brazo relajado 4 s y luego apretar el puño 4 s.
 6. Para el análisis, abrir MATLAB en la carpeta `matlab/`, ejecutar `emg_app.m` (busca el puerto solo; si falla, escribir el nombre, por ejemplo "COM3", en la variable `PUERTO`).
